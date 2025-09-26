@@ -1,0 +1,5 @@
+/Users/alien/Desktop/Stickin/Asteroids/.utmp/RelWithDebInfo/1n5w5w6h/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/alien/Desktop/Stickin/Asteroids/.utmp/RelWithDebInfo/1n5w5w6h/armeabi-v7a/CMakeFiles/rebuild_cache.dir
+/Users/alien/Desktop/Stickin/Asteroids/.utmp/RelWithDebInfo/1n5w5w6h/armeabi-v7a/FramePacing/CMakeFiles/swappywrapper.dir
+/Users/alien/Desktop/Stickin/Asteroids/.utmp/RelWithDebInfo/1n5w5w6h/armeabi-v7a/FramePacing/CMakeFiles/edit_cache.dir
+/Users/alien/Desktop/Stickin/Asteroids/.utmp/RelWithDebInfo/1n5w5w6h/armeabi-v7a/FramePacing/CMakeFiles/rebuild_cache.dir

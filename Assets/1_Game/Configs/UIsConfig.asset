@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0e181236c7824c098f17df09092f12c, type: 3}
+  m_Name: UIsConfig
+  m_EditorClassIdentifier: 
+  startUI: {fileID: 1896828289552909500, guid: 2ea0e2894989343719d85d3904cbf5c1, type: 3}
+  _menusPrefabs:
+  - {fileID: 1896828289552909500, guid: 2ea0e2894989343719d85d3904cbf5c1, type: 3}
+  - {fileID: 9167321979936307595, guid: d67f59195356b49fc8a8d7dbe5d68ad8, type: 3}
+  - {fileID: 9001162318889893018, guid: 8831162ac56804deca596b1f0457ee1e, type: 3}
+  - {fileID: 1522153525322054807, guid: cdd71261e220047abbb107ee3ef03166, type: 3}
+  _linkMenusPrefabs: []
